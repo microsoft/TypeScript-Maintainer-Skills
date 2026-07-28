@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.triage-mcp-data/
+.test-data/
+*.log

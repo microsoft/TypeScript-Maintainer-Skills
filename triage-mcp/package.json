@@ -1,0 +1,34 @@
+{
+  "name": "typescript-triage-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A security-focused MCP server for TypeScript issue triage",
+  "bin": {
+    "typescript-triage-mcp": "./dist/src/index.js"
+  },
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "start": "node dist/src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "@yarnpkg/cli-dist": "4.17.1",
+    "ipaddr.js": "2.4.0",
+    "jsonc-parser": "3.3.1",
+    "npm": "10.9.3",
+    "npm-package-arg": "12.0.2",
+    "undici": "7.29.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/npm-package-arg": "6.1.4",
+    "typescript": "7.0.2"
+  }
+}
